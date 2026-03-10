@@ -1,0 +1,26 @@
+#/control/cout/ignoreThreadsExcept 0
+/control/verbose 2
+/run/verbose 1
+
+
+#/process/em/fluo true
+#/process/em/pixe true
+#/process/em/augerCascade true
+#/process/em/auger true
+#/process/em/deexcitationIgnoreCut true
+
+
+
+/run/initialize
+  
+#/vis/scene/endOfEventAction accumulate 10000
+
+
+#/analysis/setFileName  ../Analysis/test200keV.root
+
+/analysis/openFile  ../Analysis/test6M.root
+#/gun/energy 200 keV
+#/tracking/verbose 2    #径迹的终端输出
+/run/beamOn 100000000
+#/analysis/write
+#/analysis/closeFile
